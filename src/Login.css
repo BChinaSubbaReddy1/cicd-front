@@ -1,0 +1,192 @@
+/* src/Login.css */
+
+/* Fix the overflowing text in the sidebar */
+.me h1 {
+  font-size: 1.25rem;
+  margin: 0;
+  word-break: break-word; /* Prevents long text from breaking layout */
+  line-height: 1.2;
+}
+
+/* Fix the squashed links */
+.nav-link {
+  display: block; /* Forces them to be on separate lines */
+  padding: 10px 14px;
+  color: var(--text-muted);
+  text-decoration: none;
+  border-radius: 8px;
+  transition: all 0.2s;
+  font-size: 0.95rem;
+  margin-bottom: 5px; /* Adds space between links */
+}
+
+/* Make the Logout button look better */
+.logout-btn {
+  width: 100%;
+  padding: 10px;
+  background: rgba(239, 68, 68, 0.1); /* Light red background */
+  border: 1px solid #ef4444;
+  color: #ef4444;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 20px;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.logout-btn:hover {
+  background: #ef4444;
+  color: white;
+}
+
+.login-wrapper {
+  background: linear-gradient(to right, #e0eafc, #cfdef3);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.login-wrapper .container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 1200px;
+  padding: 40px;
+  background-color: white;
+  border-radius: 20px;
+  box-shadow: 0 12px 50px rgba(0, 0, 0, 0.1);
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.login-wrapper .header-content {
+  flex: 1;
+  min-width: 300px;
+}
+
+.login-wrapper .header-content h1 {
+  font-size: 48px;
+  color: #2a2a72;
+  margin-bottom: 15px;
+}
+
+.login-wrapper .header-content h2 {
+  font-size: 20px;
+  color: #333;
+  line-height: 1.5;
+}
+
+.login-wrapper .login-box {
+  flex: 1;
+  min-width: 350px;
+  padding: 30px;
+  background-color: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.06);
+}
+
+.login-wrapper .popup-header {
+  font-size: 24px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.login-wrapper label {
+  display: block;
+  margin-top: 12px;
+  font-size: 14px;
+  color: #333;
+}
+
+.login-wrapper input,
+.login-wrapper select {
+  width: 100%;
+  padding: 14px;
+  margin-top: 6px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  background-color: #fff;
+  color: #333;
+  transition: border-color 0.2s;
+  outline: none;
+}
+
+.login-wrapper input:focus,
+.login-wrapper select:focus {
+  border-color: #2a2a72;
+  box-shadow: 0 0 8px rgba(42, 42, 114, 0.3);
+}
+
+.login-wrapper .login-btn {
+  width: 100%;
+  margin-top: 20px;
+  background-color: #2a2a72;
+  color: #fff;
+  padding: 14px;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.login-wrapper .login-btn:hover {
+  background-color: #1e1e56;
+}
+
+.login-wrapper .forgotpassword {
+  text-align: right;
+  margin-top: 10px;
+  font-size: 13px;
+  color: #2a2a72;
+  cursor: pointer;
+}
+
+.login-wrapper .toggle-signup {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.login-wrapper .toggle-signup span {
+  color: #2a2a72;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.login-wrapper .error-message {
+  color: #d32f2f;
+  font-size: 14px;
+  margin-top: 12px;
+  text-align: center;
+}
+
+.login-wrapper #footer {
+  margin-top: 40px;
+  text-align: center;
+  width: 100%;
+}
+
+.login-wrapper .socialmedia {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+@media (max-width: 768px) {
+  .login-wrapper .container {
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+  }
+}
